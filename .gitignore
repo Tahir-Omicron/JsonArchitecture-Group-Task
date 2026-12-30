@@ -1,0 +1,6 @@
+.vs/
+bin/
+obj/
+*.user
+groups.json
+students.json
